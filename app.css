@@ -1,0 +1,254 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #222;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.app-container {
+  background: #2d2d2d;
+  width: 420px;
+  height: 640px;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+/* List View */
+.list-view {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+h2 {
+  margin: 0 0 15px 0;
+}
+
+.top-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.sort-select {
+  padding: 5px;
+  border-radius: 6px;
+  border: none;
+}
+
+.note-list {
+  flex: 1;
+  overflow-y: auto;
+  margin-top: 10px;
+}
+
+.note-item {
+  background: #444;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  cursor: default;
+}
+
+.note-item:hover {
+  background: #555;
+}
+
+.note-text {
+  cursor: pointer;
+}
+
+.note-actions {
+  margin-top: 6px;
+  display: flex;
+  gap: 6px;
+}
+
+.child-btn {
+  background: #007bff;
+  border: none;
+  border-radius: 4px;
+  padding: 3px 8px;
+  cursor: pointer;
+  color: white;
+}
+
+.trash-btn {
+  background: crimson;
+  border: none;
+  border-radius: 4px;
+  padding: 3px 8px;
+  cursor: pointer;
+  color: white;
+}
+
+.child-notes {
+  margin-left: 20px;
+  margin-top: 6px;
+  border-left: 2px solid #666;
+  padding-left: 10px;
+}
+
+.empty {
+  text-align: center;
+  margin-top: 50px;
+  color: #aaa;
+}
+
+.add-btn {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: none;
+  background: #007bff;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transition: 0.2s;
+}
+.add-btn:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+/* Editor View */
+.editor-view {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.title-input {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+}
+
+.content-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  resize: none;
+  font-size: 14px;
+}
+
+.editor-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.save-btn {
+  background: purple;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: crimson;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.modal {
+  background: #333;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  width: 300px;
+  animation: fadeIn 0.2s ease;
+}
+
+.modal-actions {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.cancel-btn {
+  background: #666;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cancel-btn:hover {
+  background: #555;
+}
+
+.confirm-btn {
+  background: crimson;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.confirm-btn:hover {
+  background: #b30000;
+}
+
+/* Modal animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
